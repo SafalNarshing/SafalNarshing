@@ -1,6 +1,6 @@
 <!-- <img src="https://github.com/SafalNarsingh/SafalNarsingh/blob/bbcd8f6cca149e32c1c5d794d8079e62c8ed34f4/banner_final_github.gif">   -->
 
-<img src="https://github.com/SafalNarsingh/SafalNarsingh/blob/498d85701f83e71695a6855f4a4b89a72adf0eea/banner_final.png" width="100%" alt="Safal Narshing Shrestha Banner">
+<img src="https://github.com/SafalNarshing/SafalNarshing/blob/9423e2b607fc7fcebbbefaa1ddabe79d8f1406e5/banner_new.png" width="100%" alt="Safal Narshing Shrestha Banner">
 
 <table><tr><td valign = "top" width = 50%>
 
