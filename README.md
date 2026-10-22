@@ -15,6 +15,8 @@
 <td valign = "top" width = 50%>
 
 ## Blogs 
+**2026-10-20** — [Will Rust Replace Python in AI? The Real Battle Is Happening Underneath](https://medium.com/towards-artificial-intelligence/will-rust-replace-python-in-ai-the-real-battle-is-happening-underneath-15b885d0e280)
+
 **2025-08-09** — [Solving Sudoku Like a Human — Heuristic Strategies and Puzzle Generation](https://medium.com/@safalnarsingh/solving-sudoku-like-a-human-heuristic-strategies-and-puzzle-generation-25ea9cf0da26)
 
 **2025-04-10** — [Fundamentals of Machine Learning(ML)](https://medium.com/@safalnarsingh/fundamentals-of-machine-learning-ml-36f29e8d3cd4)
