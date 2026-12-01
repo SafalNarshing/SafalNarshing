@@ -5,9 +5,13 @@
 <table><tr><td valign = "top" width = 50%>
 
 ## Publications
-**2025** — [A Study Of Sudoku Solving Algorithms: Backtracking and Heuristic(Preprint)](https://www.researchgate.net/publication/395717047_A_Study_Of_Sudoku_Solving_Algorithms_Backtracking_and_Heuristic)
 
-**2026** - [Nwāchā Munā: A Devanagari Speech Corpus and Proximal Transfer Benchmark for Nepal Bhasha ASR (CHIPSAL 2026, ACL) ](https://aclanthology.org/2026.chipsal-1.11/#)
+**2026** - [ShrutiParichhya: A Nepali ASR Evaluation Dataset and Error Analysis of Fine-Tuned ASR Models (IJCA, Vol. 187, No. 152)](https://www.ijcaonline.org/archives/volume187/number152/shrutiparichhya-a-nepali-asr-evaluation-dataset-and-error-analysis-of-fine-tuned-asr-models/)
+
+**2026** - [Nwāchā Munā: A Devanagari Speech Corpus and Proximal Transfer Benchmark for Nepal Bhasha ASR (CHiPSAL 2026, ACL)](https://aclanthology.org/2026.chipsal-1.11/)
+
+**2025** — [A Study Of Sudoku Solving Algorithms: Backtracking and Heuristic (Preprint)](https://www.researchgate.net/publication/395717047_A_Study_Of_Sudoku_Solving_Algorithms_Backtracking_and_Heuristic)
+
 
 
  </td>
